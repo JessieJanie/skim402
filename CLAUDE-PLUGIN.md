@@ -1,7 +1,7 @@
 # Claude plugin reviewer documentation
 
-The directory plugin now lives in **plugins/skim**, not the repository root.
+The directory plugin lives in **plugins/skim**, not the repository root.
 
-See [the complete reviewer notes](plugins/skim/CLAUDE-PLUGIN.md) and [installation guide](plugins/skim/README.md).
+See [the plugin README](plugins/skim/README.md) and [reviewer notes](plugins/skim/CLAUDE-PLUGIN.md).
 
-Karilyn must review this change before merging or resubmitting. When she elects to resubmit the existing entry, its plugin-folder field must be **plugins/skim** in JessieJanie/skim402. The separate npm client remains outside that folder. No merge, live-site deployment, npm release, or directory resubmission is performed by this branch.
+Version 1.0.2 is a remote-only plugin named `skim-web-reader` (**Skim Web Reader**). It connects to https://skim402.com/mcp and does not ship a local server. When resubmitting the existing directory entry, the plugin folder stays **plugins/skim** in JessieJanie/skim402. The separate npm client remains outside that folder.

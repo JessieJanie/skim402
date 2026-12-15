@@ -1,11 +1,12 @@
 {
+  "description": "Skim Web Reader connects to Skim's public Streamable HTTP MCP server. The optional API key is substituted from plugin settings.",
   "mcpServers": {
     "skim": {
-      "type": "stdio",
-      "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/claude-plugin/src/server.mjs"],
-      "env": {
-        "SKIM_PLUGIN_CONFIGURED_API_KEY": "${user_config.skim_api_key}"
+      "type": "http",
+      "url": "https://skim402.com/mcp",
+      "description": "Skim Web Reader",
+      "headers": {
+        "Authorization": "Bearer ${user_config.skim_api_key}"
       }
     }
   }
