@@ -1,19 +1,27 @@
 {
-  "name": "skim",
-  "displayName": "Skim — Clean Web Reader",
-  "version": "1.0.1",
-  "description": "Read public pages and PDFs, extract data, crawl sites, create page watches, and read Signals through skim402.com. Sends requested URLs and options to Skim and consumes your plan credits. Readable local source; API key configured in plugin settings; no wallet access.",
-  "author": { "name": "JessieJanie", "url": "https://github.com/JessieJanie" },
+  "name": "skim-web-reader",
+  "displayName": "Skim Web Reader",
+  "version": "1.0.2",
+  "description": "Read public pages as clean Markdown through Skim's hosted MCP server. skim_read needs no key. An optional API key is entered in plugin settings and sent only as a Bearer token.",
+  "author": {
+    "name": "JessieJanie",
+    "url": "https://github.com/JessieJanie"
+  },
   "homepage": "https://skim402.com",
   "repository": "https://github.com/JessieJanie/skim402",
   "license": "MIT",
+  "keywords": ["skim", "web-reader", "markdown"],
   "icon": "./skim-logo-400.png",
+  "documentationUrl": "https://skim402.com/docs",
+  "supportUrl": "https://skim402.com/contact",
+  "privacyPolicyUrl": "https://skim402.com/privacy",
+  "termsOfServiceUrl": "https://skim402.com/terms",
   "userConfig": {
     "skim_api_key": {
       "type": "string",
       "title": "Skim API key",
-      "description": "Your sk402_ key from skim402.com/pricing. Tool calls consume plan credits and may incur overage charges if enabled on your plan. Do not enter a wallet private key.",
-      "required": true,
+      "description": "Optional. Leave blank to use skim_read with no key. To use plan credits on other tools, paste a sk402_ key from skim402.com/pricing. This is not a wallet private key.",
+      "required": false,
       "sensitive": true
     }
   }
